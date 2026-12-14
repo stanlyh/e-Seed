@@ -1,1 +1,35 @@
-/target
+# Compilación de Cargo
+/target/
+
+# Cargo.lock SÍ se versiona: este proyecto es un binario (aplicación)
+
+# Archivos de respaldo de rustfmt
+**/*.rs.bk
+
+# Datos de depuración de MSVC (Windows)
+*.pdb
+
+# Perfiles de cobertura y rendimiento
+*.profraw
+*.profdata
+perf.data*
+flamegraph.svg
+
+# Variables de entorno / secretos
+.env
+.env.*
+!.env.example
+
+# Editores e IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
