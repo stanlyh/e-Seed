@@ -3,6 +3,12 @@
 
 # Cargo.lock SÍ se versiona: este proyecto es un binario (aplicación)
 
+# Frontend (Electron / Node)
+node_modules/
+/frontend/out/
+/frontend/dist/
+npm-debug.log*
+
 # Archivos de respaldo de rustfmt
 **/*.rs.bk
 

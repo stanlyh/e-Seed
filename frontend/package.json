@@ -1,0 +1,13 @@
+{
+  "name": "e-seed-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Frontend de escritorio de e-Seed con Electron",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}
