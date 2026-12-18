@@ -1,7 +1,7 @@
 # Compilación de Cargo
-/target/
+/backend/target/
 
-# Cargo.lock SÍ se versiona: este proyecto es un binario (aplicación)
+# backend/Cargo.lock SÍ se versiona: el backend es un binario (aplicación)
 
 # Frontend (Electron / Node)
 node_modules/
