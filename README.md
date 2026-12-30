@@ -4,8 +4,8 @@ Proyecto con backend en Rust (paquete `e_seed`, biblioteca y ejecutable) y front
 
 ## Requisitos
 
-- [Rust](https://www.rust-lang.org/tools/install) (incluye `cargo`), versión 1.85 o superior (el backend usa la edición 2024).
-- [Node.js](https://nodejs.org/) con `npm`, para el frontend.
+- [Rust](https://www.rust-lang.org/tools/install) (incluye `cargo`), versión 1.101.0 (fijada en `backend/rust-toolchain.toml`; `rustup` la selecciona automáticamente).
+- [Node.js](https://nodejs.org/) 22.12 o superior y [pnpm](https://pnpm.io/installation) 10, para el frontend.
 
 ## Uso del backend (Rust)
 
@@ -33,8 +33,8 @@ Desde la carpeta `frontend/`:
 
 ```sh
 cd frontend
-npm install   # instalar dependencias (solo la primera vez)
-npm start     # abrir la aplicación
+pnpm install  # instalar dependencias (solo la primera vez)
+pnpm start    # abrir la aplicación
 ```
 
 ## Estructura
@@ -46,6 +46,7 @@ e-Seed/
 ├── backend/               # Rust
 │   ├── Cargo.toml         # configuración y dependencias
 │   ├── Cargo.lock         # versiones exactas de las dependencias
+│   ├── rust-toolchain.toml # versión de Rust fijada
 │   ├── src/
 │   │   ├── lib.rs         # biblioteca: código compartido
 │   │   ├── main.rs        # punto de entrada del ejecutable
@@ -55,7 +56,7 @@ e-Seed/
 │   └── examples/          # ejemplos (cargo run --example <nombre>)
 └── frontend/              # aplicación de escritorio con Electron
     ├── package.json
-    ├── package-lock.json
+    ├── pnpm-lock.yaml
     ├── assets/            # iconos e imágenes
     └── src/
         ├── main/          # proceso principal: ventanas y ciclo de vida

@@ -8,6 +8,7 @@ node_modules/
 /frontend/out/
 /frontend/dist/
 npm-debug.log*
+.pnpm-debug.log*
 
 # Archivos de respaldo de rustfmt
 **/*.rs.bk
